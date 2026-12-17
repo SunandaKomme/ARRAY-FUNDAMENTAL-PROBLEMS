@@ -1,5 +1,5 @@
-/* Intersection of sorted arrays Return the values that appear in both sorted arrays.
- Clarify whether repeated shared values should appear once or according to their frequency*/
+//  Intersection of sorted arrays Return the values that appear in both sorted arrays there should be no repeated values.
+ 
  import java.util.*;
  public class intersectionofsortedarrays{
     public static void main(String[]args){
